@@ -1,0 +1,17 @@
+{
+  "info": {
+    "name": "API Perpustakaan",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {"name":"GET semua buku (200)","request":{"method":"GET","url":"http://localhost:3000/buku"}},
+    {"name":"GET buku ID 1 (200)","request":{"method":"GET","url":"http://localhost:3000/buku/1"}},
+    {"name":"GET buku ID 999 (404)","request":{"method":"GET","url":"http://localhost:3000/buku/999"}},
+    {"name":"POST tambah buku (201)","request":{"method":"POST","header":[{"key":"Content-Type","value":"application/json"}],"body":{"mode":"raw","raw":"{\n  \"judul\": \"Pulang\",\n  \"penulis\": \"Tere Liye\",\n  \"stok\": 4\n}"},"url":"http://localhost:3000/buku"}},
+    {"name":"POST input salah (400)","request":{"method":"POST","header":[{"key":"Content-Type","value":"application/json"}],"body":{"mode":"raw","raw":"{\n  \"judul\": \"\",\n  \"penulis\": \"Tere Liye\",\n  \"stok\": -1\n}"},"url":"http://localhost:3000/buku"}},
+    {"name":"PUT ubah buku ID 1 (200)","request":{"method":"PUT","header":[{"key":"Content-Type","value":"application/json"}],"body":{"mode":"raw","raw":"{\n  \"judul\": \"Laskar Pelangi (Edisi Baru)\",\n  \"penulis\": \"Andrea Hirata\",\n  \"stok\": 10\n}"},"url":"http://localhost:3000/buku/1"}},
+    {"name":"PUT ID 999 (404)","request":{"method":"PUT","header":[{"key":"Content-Type","value":"application/json"}],"body":{"mode":"raw","raw":"{\n  \"judul\": \"X\",\n  \"penulis\": \"Y\",\n  \"stok\": 1\n}"},"url":"http://localhost:3000/buku/999"}},
+    {"name":"DELETE buku ID 2 (200)","request":{"method":"DELETE","url":"http://localhost:3000/buku/2"}},
+    {"name":"DELETE ID 999 (404)","request":{"method":"DELETE","url":"http://localhost:3000/buku/999"}}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "api-perpustakaan",
+  "version": "1.0.0",
+  "description": "Latihan mandiri Pemrograman Web Pertemuan 10 - REST API Perpustakaan",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "express": "^4.19.2" }
+}

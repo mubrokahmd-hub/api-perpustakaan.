@@ -1,0 +1,10 @@
+CARA JALANIN (tanpa npm install, Express sudah termasuk)
+1. Pastikan Node.js terpasang: buka terminal, ketik  node -v
+2. Ekstrak zip ini, masuk folder api-perpustakaan
+3. Windows: klik 2x jalankan.bat | Mac/Linux: ./jalankan.sh
+   (atau di terminal: node server.js)
+4. Buka http://localhost:3000 di browser (frontend)
+5. Tes API: import Perpustakaan.postman_collection.json ke Postman
+
+Jangan buka index.html langsung dari file explorer.
+Ganti NAMA & NIM di komentar paling atas server.js.
